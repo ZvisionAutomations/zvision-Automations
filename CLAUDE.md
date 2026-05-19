@@ -113,3 +113,35 @@ Quando o usuário pedir skill nova:
 4. Se a skill precisar de arquivos de apoio (templates, exemplos),
    criar dentro da pasta da skill
 5. Seguir o fluxo da skill-creator nativa do Claude Code
+
+---
+
+## Zvision Automations — Contexto do negócio
+
+> Seção gerada pelo `/instalar`. Edite aqui quando o negócio evoluir.
+
+**O que é esse workspace:** Operação da Zvision Automations. Aqui ficam clientes, propostas, conteúdo e entregas da agência de automação.
+
+**Estrutura de pastas:**
+- `_memoria/` — quem é a Zvision, como falamos, foco atual
+- `identidade/` — sistema visual Volt (dark, electric lime, Geist)
+- `clientes/` — uma subpasta por cliente, autossuficiente
+- `briefings/` — briefings antes de virar cliente
+- `propostas/` — propostas em andamento
+- `marketing/` — conteúdo institucional da Zvision
+- `saidas/` — documentos pontuais, análises
+- `dados/` — arquivos a analisar (relatórios de cliente, exports)
+- `tarefas.md` — pipeline da agência
+
+**Serviços principais:**
+- Automação de processos operacionais (conectar sistemas, eliminar tarefas repetitivas)
+- Automação de vendas e atendimento
+- Diagnóstico e implementação de stack de automação para PMEs premium
+
+**Time:** Caio (comercial — SDR, closer, aquisição) + Sócio (operação — montagem das automações, entrega)
+
+**Regras do sistema:**
+- Cliente novo → criar pasta `clientes/<Nome>/` com briefing e estratégia
+- Proposta nova → `propostas/<cliente>-<data>.html` antes de fechar
+- Casos de sucesso ficam em `clientes/<Nome>/caso.md` (reuso em pitches)
+- Conteúdo institucional vai em `marketing/` com data no nome do arquivo
